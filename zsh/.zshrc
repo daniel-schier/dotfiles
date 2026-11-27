@@ -28,6 +28,9 @@ alias la="ls -la"
 # Homebrew completions (must be before compinit)
 fpath=("$HOMEBREW_PREFIX/share/zsh/site-functions" $fpath)
 
+# Docker CLI completions
+fpath=(/Users/dschier/.docker/completions $fpath)
+
 # Autocomplete
 autoload -U compinit && compinit
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
