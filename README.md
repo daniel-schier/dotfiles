@@ -11,13 +11,13 @@ directory.
 | Package    | Installs                                                     |
 |------------|--------------------------------------------------------------|
 | `agents`   | `~/.agents/`: instructions, agents, skills, and templates |
-| `ghostty`  | `~/.config/ghostty/config`                                  |
 | `git`      | `~/.gitconfig`, `~/.gitconfig-cozybadger`, `~/.gitmessage` |
 | `mise`     | `~/.config/mise/config.toml`                                |
 | `peek`     | `~/.config/peek/config.toml`                                 |
 | `peep`     | `~/.config/peep/peep.toml`                                  |
 | `ssh`      | `~/.ssh/config`                                             |
 | `starship` | `~/.config/starship.toml`                                   |
+| `supacode` | `~/.config/supacode/config.json`, `~/.config/supacode/config.ghostty` |
 | `zed`      | `~/.config/zed/settings.json`                               |
 | `zsh`      | `~/.zshrc`, `~/.zprofile`                                   |
 

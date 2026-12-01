@@ -4,7 +4,7 @@ taplo = "0.10.0"
 actionlint = "1.7.12"
 
 [vars]
-packages = "agents ghostty git mise peek peep ssh starship zed zsh"
+packages = "agents git mise peek peep ssh starship supacode zed zsh"
 
 [tasks.setup]
 description = "Install tools and enable this repository's Git hook"

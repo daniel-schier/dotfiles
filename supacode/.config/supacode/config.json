@@ -1,0 +1,57 @@
+{
+  "agentPresenceBadgesEnabled" : true,
+  "analyticsEnabled" : true,
+  "appVisibility" : "dockAndMenuBar",
+  "appearanceMode" : "dark",
+  "automatedActionPolicy" : "cliOnly",
+  "automaticRepositoryRefreshEnabled" : true,
+  "chromeTextSize" : "standard",
+  "confirmCloseSurface" : true,
+  "confirmCloseTab" : "busy",
+  "confirmQuitMode" : "auto",
+  "copyIgnoredOnWorktreeCreate" : false,
+  "copyUntrackedOnWorktreeCreate" : false,
+  "crashReportsEnabled" : true,
+  "defaultEditorID" : "auto",
+  "deleteBranchOnDeleteWorktree" : true,
+  "fetchOriginBeforeWorktreeCreation" : true,
+  "forgeEnabledByID" : {
+    "gitlab" : false
+  },
+  "ghosttyUserConfigMode" : "mergeAfterDefault",
+  "githubIntegrationEnabled" : true,
+  "globalScripts" : [
+
+  ],
+  "globalToggleVisibilityHotkey" : {
+    "isEnabled" : true,
+    "keyCode" : 17,
+    "modifiers" : 9
+  },
+  "hoverFocusMode" : "never",
+  "inAppNotificationsEnabled" : true,
+  "mergedWorktreeAction" : "delete",
+  "moveNotifiedWorktreeToTop" : true,
+  "muteNotificationsForActiveSurface" : true,
+  "notificationRetentionLimit" : 200,
+  "notificationScope" : "all",
+  "notificationSound" : "never",
+  "notificationsGroupedByWorktree" : false,
+  "notificationsUnreadOnly" : false,
+  "openFileScript" : "",
+  "promptForWorktreeCreation" : true,
+  "pullRequestMergeStrategy" : "merge",
+  "remoteSessionPersistenceEnabled" : true,
+  "richAgentNotificationsEnabled" : true,
+  "shortcutOverrides" : {
+
+  },
+  "systemNotificationsEnabled" : true,
+  "terminalBackgroundTransparencyEnabled" : false,
+  "terminalHibernationEnabled" : true,
+  "terminalThemeSyncEnabled" : false,
+  "terminateSessionsOnQuit" : true,
+  "updateChannel" : "stable",
+  "updatesAutomaticallyCheckForUpdates" : true,
+  "updatesAutomaticallyDownloadUpdates" : false
+}

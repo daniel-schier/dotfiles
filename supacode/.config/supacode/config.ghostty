@@ -1,0 +1,19 @@
+# Supacode Ghostty config.
+# In merge mode these settings are read after your main Ghostty config, so
+# they override conflicts and merge the rest. In exclusive mode this file is
+# read on its own. Anything Ghostty understands works here.
+# Example:
+# theme = catppuccin-mocha
+# font-size = 14
+
+# Fonts
+font-family = Hack Nerd Font Mono Regular
+font-size = 14
+
+# Appearance
+theme = Catppuccin Frappe
+window-decoration = true
+background-opacity = 0.92
+background-blur = true
+window-padding-x = 10
+window-padding-y = 10
