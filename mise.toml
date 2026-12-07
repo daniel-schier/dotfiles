@@ -21,6 +21,10 @@ run = "stow --no-folding {{vars.packages}}"
 description = "Refresh dotfile symlinks after adding or moving files"
 run = "stow --restow --no-folding {{vars.packages}}"
 
+[tasks."restow:dry-run"]
+description = "Preview dotfile symlink changes without modifying the filesystem"
+run = "stow --simulate --verbose --restow --no-folding {{vars.packages}}"
+
 [tasks.unstow]
 description = "Remove dotfile symlinks"
 run = "stow --delete {{vars.packages}}"
