@@ -23,11 +23,6 @@
   "globalScripts" : [
 
   ],
-  "globalToggleVisibilityHotkey" : {
-    "isEnabled" : true,
-    "keyCode" : 17,
-    "modifiers" : 9
-  },
   "hoverFocusMode" : "never",
   "inAppNotificationsEnabled" : true,
   "mergedWorktreeAction" : "delete",
