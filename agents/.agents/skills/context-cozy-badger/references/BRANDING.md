@@ -2,6 +2,7 @@
 
 ## Identity and voice
 
+- Slogan: "Where web services are cozy, intuitive, and easy. As they should be."
 - Write the company name as **Cozy Badger**. Use `cozybadgerde` for the
   organization handle, not as the display name.
 - Keep the experience simple, convenient, and comfortable. These are the

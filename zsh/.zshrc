@@ -48,3 +48,7 @@ command -v starship >/dev/null && eval "$(starship init zsh)"
 
 # Peep
 command -v peep >/dev/null && peep
+
+# Added by the Sliplane installer
+export PATH='/Users/dschier/.sliplane/bin':"$PATH"
+if command -v sliplane >/dev/null; then command -v compdef >/dev/null || { autoload -Uz compinit && compinit -i; }; eval "$(sliplane completion zsh)"; fi
