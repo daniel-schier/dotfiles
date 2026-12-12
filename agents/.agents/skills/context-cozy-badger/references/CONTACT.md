@@ -7,10 +7,19 @@
 | Company website | <https://www.cozybadger.de/> |
 | Public code organization | <https://github.com/cozybadgerde/> |
 | General inquiries | <mailto:hello@cozybadger.de> |
+| Billing | <mailto:billing@cozybadger.de> |
+| Support | <mailto:support@cozybadger.de> |
+| Development | <mailto:devel@cozybadger.de> |
+| LinkedIn | <https://www.linkedin.com/company/cozybadgerde> |
 | Contact page | <https://news.cozybadger.de/contact/> |
 | Company background | <https://news.cozybadger.de/about/> |
 | Legal notice | <https://news.cozybadger.de/impressum/> |
 | Privacy information | <https://news.cozybadger.de/datenschutz/> |
+
+## Company details
+
+- Address: Cozy Badger - Daniel Schier, Fetscherstr. 25, 01307 Dresden, Germany
+- Wirtschaftsidentifikationsnummer (W-IdNr.): DE452796071
 
 ## Routing instructions
 
