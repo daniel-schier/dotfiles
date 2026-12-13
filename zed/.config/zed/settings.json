@@ -43,6 +43,9 @@
     "dark": "Catppuccin Frappé"
   },
   "agent": {
+    "threads_sidebar": {
+      "position": "right"
+    },
     "dock": "right",
     "default_model": {
       "provider": "copilot_chat",
