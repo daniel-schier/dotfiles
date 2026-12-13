@@ -11,6 +11,7 @@ directory.
 | Package    | Installs                                                     |
 |------------|--------------------------------------------------------------|
 | `agents`   | `~/.agents/`: instructions, agents, skills, and templates |
+| `fish`     | `~/.config/fish/conf.d/dotfiles.fish`                        |
 | `git`      | `~/.gitconfig`, `~/.gitconfig-cozybadger`, `~/.gitmessage` |
 | `mise`     | `~/.config/mise/config.toml`                                |
 | `peek`     | `~/.config/peek/config.toml`                                 |
@@ -23,10 +24,10 @@ directory.
 
 ## Bootstrap
 
-Install mise and Stow with [Homebrew](https://brew.sh):
+Install fish, mise, and Stow with [Homebrew](https://brew.sh):
 
 ```bash
-brew install mise stow
+brew install fish mise stow
 ```
 
 Clone the repository and install the packages:
@@ -50,6 +51,14 @@ such as Starship and `peep`.
 Mise pins repository check tools and runs tasks. The `mise` package provides
 your global Node.js and npm environment.
 
+## Fish
+
+The fish package adds a startup snippet without replacing `config.fish`.
+It uses fish's built-in history, highlighting, and completions, plus Starship,
+mise, peep, and Sliplane when installed. Fish keeps its own history; it does
+not import the Zsh history. Start it with `fish` to try it without changing
+your default shell.
+
 ## Node.js and npm
 
 After stowing the `mise` package, install its tools and open a new terminal:
@@ -60,7 +69,7 @@ mise install
 
 The global config selects the current Node.js LTS line, including npm and npx.
 Projects can override this default in their mise configuration, `.nvmrc`, or
-`.node-version`. Zsh activates mise instead of fnm.
+`.node-version`. Zsh and fish activate mise instead of fnm.
 
 Corepack and Defuddle are separate mise-managed npm tools, so they stay
 available when switching Node.js versions. To add another global CLI, use
@@ -90,14 +99,16 @@ repository. Re-stow after adding files to a package. Update `vars.packages` in
 ## Checks
 
 Run `mise run check` to validate TOML, shell syntax, GitHub Actions workflows,
-and working files for secrets. Mise supplies the pinned tools; Zsh comes with
-macOS. Shell activation is not required for these tasks.
+and working files for secrets. Mise supplies the pinned tools; install fish
+separately. Zsh comes with macOS. Shell activation is not required for these
+tasks.
 
 ## Secrets
 
 Do not commit secrets or SSH private keys. Keep private keys as local files in
-`~/.ssh/`. The shell sources `~/.config/zsh/secrets.zsh` if it exists; manage
-that file outside this repository.
+`~/.ssh/`. Zsh sources `~/.config/zsh/secrets.zsh` if it exists. Fish sources
+`~/.config/fish/secrets.fish` if it exists. Manage these files outside this
+repository and use each shell's syntax.
 
 `mise run setup` sets this clone's `core.hooksPath` to `.githooks`. The
 pre-commit hook runs Gitleaks against staged changes and blocks the commit if

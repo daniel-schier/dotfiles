@@ -4,7 +4,7 @@ taplo = "0.10.0"
 actionlint = "1.7.12"
 
 [vars]
-packages = "agents git mise peek peep ssh starship supacode zed zsh"
+packages = "agents fish git mise peek peep ssh starship supacode zed zsh"
 
 [tasks.setup]
 description = "Install tools and enable this repository's Git hook"
@@ -37,7 +37,7 @@ depends = ["check:toml", "check:shell", "check:workflows", "secrets"]
 run = "taplo check --no-schema mise.toml mise/.config/mise/config.toml .gitleaks.toml peek/.config/peek/config.toml peep/.config/peep/peep.toml starship/.config/starship.toml"
 
 [tasks."check:shell"]
-run = ["zsh -n zsh/.zshrc zsh/.zprofile", "sh -n .githooks/pre-commit"]
+run = ["zsh -n zsh/.zshrc zsh/.zprofile", "fish -n fish/.config/fish/conf.d/dotfiles.fish", "sh -n .githooks/pre-commit"]
 
 [tasks."check:workflows"]
 run = "actionlint"
