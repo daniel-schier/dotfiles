@@ -42,7 +42,7 @@
 
   },
   "systemNotificationsEnabled" : true,
-  "terminalBackgroundTransparencyEnabled" : false,
+  "terminalBackgroundTransparencyEnabled" : true,
   "terminalHibernationEnabled" : true,
   "terminalThemeSyncEnabled" : false,
   "terminateSessionsOnQuit" : true,
