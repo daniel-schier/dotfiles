@@ -19,7 +19,8 @@
 ## Company details
 
 - Address: Cozy Badger - Daniel Schier, Fetscherstr. 25, 01307 Dresden, Germany
-- Wirtschaftsidentifikationsnummer (W-IdNr.): DE452796071
+- Wirtschaftsidentifikationsnummer (W-IdNr.): DE452796071-00001
+- E-Rechnung/Peppol: DE92100140006334257242
 
 ## Routing instructions
 
