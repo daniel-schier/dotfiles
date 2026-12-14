@@ -13,7 +13,7 @@ font-size = 14
 # Appearance
 theme = Catppuccin Frappe
 window-decoration = true
-background-opacity = 0.80
+background-opacity = 0.90
 background-blur = true
 window-padding-x = 10
 window-padding-y = 10
