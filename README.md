@@ -11,7 +11,7 @@ directory.
 | Package    | Installs                                                     |
 |------------|--------------------------------------------------------------|
 | `agents`   | `~/.agents/`: instructions, agents, skills, and templates |
-| `fish`     | `~/.config/fish/conf.d/dotfiles.fish`                        |
+| `fish`     | `~/.config/fish/conf.d/*.fish`                              |
 | `git`      | `~/.gitconfig`, `~/.gitconfig-cozybadger`, `~/.gitmessage` |
 | `mise`     | `~/.config/mise/config.toml`                                |
 | `peek`     | `~/.config/peek/config.toml`                                 |
@@ -53,11 +53,12 @@ your global Node.js and npm environment.
 
 ## Fish
 
-The fish package adds a startup snippet without replacing `config.fish`.
-It uses fish's built-in history, highlighting, and completions, plus Starship,
-mise, peep, and Sliplane when installed. Fish keeps its own history; it does
-not import the Zsh history. Start it with `fish` to try it without changing
-your default shell.
+The fish package adds snippets under `~/.config/fish/conf.d/`, which fish loads
+automatically without replacing `config.fish`. Shared settings live in
+`dotfiles.fish`; mise, Starship, peep, and Sliplane each have a separate snippet
+that activates only when the tool is installed. Fish keeps its own history; it
+does not import the Zsh history. Start it with `fish` to try it without
+changing your default shell.
 
 ## Node.js and npm
 
