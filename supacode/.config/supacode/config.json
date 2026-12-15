@@ -1,7 +1,7 @@
 {
   "agentPresenceBadgesEnabled" : true,
   "analyticsEnabled" : true,
-  "appVisibility" : "dockAndMenuBar",
+  "appVisibility" : "dock",
   "appearanceMode" : "dark",
   "automatedActionPolicy" : "cliOnly",
   "automaticRepositoryRefreshEnabled" : true,
