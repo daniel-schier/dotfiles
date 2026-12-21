@@ -2,8 +2,19 @@
 
 palette = "catppuccin_frappe"
 
+[directory]
+truncation_length = 4
+style = "bold lavender"
+
+[git_branch]
+style = "bold mauve"
+
 [git_metrics]
 disabled = false
+
+[mise]
+disabled = false
+symbol = '🔪 '
 
 [palettes.catppuccin_frappe]
 rosewater = "#f2d5cf"
